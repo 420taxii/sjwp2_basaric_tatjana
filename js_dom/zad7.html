@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="warning">warning</p>
+    <button onclick="warning()">warning</button>
+
+    <script>
+      function warning() {
+        let warning = document.getElementById("warning");
+        warning.textContent = "vazno";
+        warning.style.color = "red";
+        warning.style.fontWeight = "bold";
+        warning.style.backgroundColor = "yellow";
+      }
+    </script>
+  </body>
+</html>
